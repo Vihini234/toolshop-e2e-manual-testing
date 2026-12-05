@@ -1,4 +1,4 @@
-# 🧰 Toolshop: End-to-End Manual Testing Project
+#  Toolshop: End-to-End Manual Testing Project
 
 End-to-end **manual QA** of a full e-commerce application (storefront, admin back office and REST API). The project covers the whole testing process: test planning, test design, execution, defect reporting, traceability and test reporting.
 
@@ -6,7 +6,7 @@ End-to-end **manual QA** of a full e-commerce application (storefront, admin bac
 
 ---
 
-## 📊 At a glance
+##  At a glance
 | | |
 |---|---|
 | Requirements covered | **15** (REQ-01 to REQ-15), all traced in the RTM |
@@ -36,7 +36,7 @@ End-to-end **manual QA** of a full e-commerce application (storefront, admin bac
 | Data Integrity | REQ-14 | 5 | UI ↔ API ↔ DB checks, optional SQL checks |
 | Non-Functional | REQ-15 | 11 | Cross-browser, responsive, WCAG, heuristics, Lighthouse, XSS |
 
-## 📁 Repository structure
+## Repository structure
 ```
 toolshop-e2e-manual-testing/
 ├── README.md
@@ -72,13 +72,13 @@ toolshop-e2e-manual-testing/
 | Defect Log | Bug tracker with Severity, Priority and Status dropdowns |
 | Exploratory Sessions | Session-based test management log |
 
-## 🔁 Test process
+## Test process
 ```
 Plan → Design (techniques) → Review → Smoke → Cycle 1 (Main) → Cycle 2 (With-bugs + exploratory)
      → Defect reporting → Retest / Regression → Test Summary Report
 ```
 
-## 🐞 Defects
+##  Defects
 Defects are logged in the workbook **Defect Log** and as individual reports in [`bug-reports/`](bug-reports/). Each report includes steps to reproduce, expected and actual results, environment, severity and priority, and evidence.
 
 <!-- After execution, replace this with your real numbers, e.g.:
@@ -90,16 +90,10 @@ Defects are logged in the workbook **Defect Log** and as individual reports in [
 | Trivial | x |
 -->
 
-## 📈 Results
+##  Results
 See [`docs/05_Test_Summary_Report.md`](docs/05_Test_Summary_Report.md).
 _Status: test design complete · execution in progress_
 
-## 🔗 Related projects
-- [CareerConnect – Playwright Automation](https://github.com/Vihini234/CareerConnect-Playwright-Automation)
-- [ReleaseRadar – QA Intelligence Platform](https://github.com/Vihini234/ReleaseRadar-QA-Intelligence-Platform)
-- [selenium-azure-quality](https://github.com/Vihini234/selenium-azure-quality)
-
-High-value manual cases from this project (the smoke suite plus the Critical cases) are good candidates for future Playwright automation.
 
 ---
 **Author:** V.W. Ranasingha · [GitHub](https://github.com/Vihini234)

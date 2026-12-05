@@ -33,5 +33,5 @@
 ## Evidence
 Save interesting responses to `evidence/api/` as `TC-API-XXX_<short>.json`. Use a screenshot of Postman or Swagger when that is clearer.
 
-## Optional next step
-Once the manual cases are done, export the Postman collection to `api-testing/` and add test scripts so it runs with Newman in GitHub Actions. This is the same setup as your RESTful Booker project.
+## Planned next step
+After manual execution, export the Postman collection to `api-testing/` and add test scripts so it runs with Newman in GitHub Actions.

@@ -1,4 +1,4 @@
-# 🧰 Toolshop: End-to-End Manual Testing Project
+# Toolshop: End-to-End Manual Testing Project
 
 End-to-end **manual QA** of a full e-commerce application (storefront, admin back office and REST API). The project covers the whole testing process: test planning, test design, execution, defect reporting, traceability and test reporting.
 
@@ -6,26 +6,26 @@ End-to-end **manual QA** of a full e-commerce application (storefront, admin bac
 
 ---
 
-## 📊 At a glance
+## At a glance
 | | |
 |---|---|
 | Requirements covered | **15** (REQ-01 to REQ-15), all traced in the RTM |
-| Test cases | **126** scripted cases across 15 modules |
+| Test cases | **131** scripted cases across 15 modules |
 | End-to-end journeys | 5 cross-module, multi-role journeys |
 | Exploratory sessions | 8 time-boxed charters |
 | Test types | Functional · Negative · Boundary · E2E · API · Data/SQL · Usability · Accessibility · Cross-browser/Responsive · Basic Security · Smoke · Regression |
 | Techniques | Equivalence partitioning · Boundary value analysis · Decision tables · State transition · Use cases · Error guessing · Heuristic evaluation |
 | Tools | Excel · Postman · Swagger UI · Chrome DevTools · Lighthouse / axe · MySQL (optional, local) · Git/GitHub |
 
-## 🧪 Coverage by module
+## Coverage by module
 | Module | Req | Test cases | Highlights |
 |---|---|---|---|
-| Registration | REQ-01 | 10 | Password rule decision table, email partitions, DOB boundaries |
+| Registration | REQ-01 | 11 | Password rule decision table, email partitions, DOB boundaries |
 | Authentication | REQ-02 | 10 | Admin vs customer roles, session, no user enumeration |
 | Product Catalogue | REQ-03 | 9 | Grid ↔ detail data consistency, pagination, rentals |
 | Search | REQ-04 | 7 | Case, partial, empty, XSS/SQL-style input |
-| Filter & Sort | REQ-05 | 11 | Sort across pagination, combined filters, price boundaries |
-| Shopping Cart | REQ-06 | 9 | Quantity BVA, total arithmetic, cart state after login |
+| Filter & Sort | REQ-05 | 13 | Sort across pagination, combined filters, price boundaries |
+| Shopping Cart | REQ-06 | 11 | Quantity BVA, total arithmetic, cart state after login |
 | Checkout & Payment | REQ-07 | 12 | All 5 payment methods, double-submit, invoice = cart |
 | My Account | REQ-08 | 7 | Password change, favourites, IDOR on invoices |
 | Contact Form | REQ-09 | 5 | Attachments, length boundaries, customer → admin flow |
@@ -36,7 +36,7 @@ End-to-end **manual QA** of a full e-commerce application (storefront, admin bac
 | Data Integrity | REQ-14 | 5 | UI ↔ API ↔ DB checks, optional SQL checks |
 | Non-Functional | REQ-15 | 11 | Cross-browser, responsive, WCAG, heuristics, Lighthouse, XSS |
 
-## 📁 Repository structure
+## Repository structure
 ```
 toolshop-e2e-manual-testing/
 ├── README.md
@@ -68,17 +68,17 @@ toolshop-e2e-manual-testing/
 | Read Me | Environments, credentials, how to fill in the workbook |
 | Summary | Live dashboard by module, type and priority. Pass rate and progress are calculated by formulas. |
 | RTM | Requirements traceability. Coverage status updates automatically (NOT STARTED / IN PROGRESS / FAILING / VERIFIED). |
-| Test Cases | 126 cases with steps, data, expected results, and dropdowns for Status, Build and Browser |
+| Test Cases | 131 cases with steps, data, expected and actual results, and dropdowns for Status, Build and Browser |
 | Defect Log | Bug tracker with Severity, Priority and Status dropdowns |
 | Exploratory Sessions | Session-based test management log |
 
-## 🔁 Test process
+## Test process
 ```
 Plan → Design (techniques) → Review → Smoke → Cycle 1 (Main) → Cycle 2 (With-bugs + exploratory)
      → Defect reporting → Retest / Regression → Test Summary Report
 ```
 
-## 🐞 Defects
+## Defects
 Defects are logged in the workbook **Defect Log** and as individual reports in [`bug-reports/`](bug-reports/). Each report includes steps to reproduce, expected and actual results, environment, severity and priority, and evidence.
 
 <!-- After execution, replace this with your real numbers, e.g.:
@@ -90,11 +90,11 @@ Defects are logged in the workbook **Defect Log** and as individual reports in [
 | Trivial | x |
 -->
 
-## 📈 Results
+## Results
 See [`docs/05_Test_Summary_Report.md`](docs/05_Test_Summary_Report.md).
 _Status: test design complete · execution in progress_
 
-## 🔗 Related projects
+## Related projects
 - [CareerConnect – Playwright Automation](https://github.com/Vihini234/CareerConnect-Playwright-Automation)
 - [ReleaseRadar – QA Intelligence Platform](https://github.com/Vihini234/ReleaseRadar-QA-Intelligence-Platform)
 - [selenium-azure-quality](https://github.com/Vihini234/selenium-azure-quality)

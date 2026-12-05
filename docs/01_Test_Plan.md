@@ -30,7 +30,7 @@ This plan describes how I test the **Toolshop** e-commerce application from star
 | Local Docker (optional) | Toolshop open-source repo with docker-compose (MySQL) | SQL data validation |
 
 **Browsers / devices:** Chrome (primary), Edge, Firefox; mobile 375px and tablet 768px through Chrome DevTools device mode.
-**Tools:** Excel test case workbook, Postman, Swagger UI, Chrome DevTools, Lighthouse / axe DevTools, Snipping Tool or ShareX for evidence, Git/GitHub. Bugs are tracked in the Defect Log sheet, mirrored as GitHub Issues if you like.
+**Tools:** Excel test case workbook, Postman, Swagger UI, Chrome DevTools, Lighthouse / axe DevTools, Snipping Tool or ShareX for evidence, Git/GitHub. Bugs are tracked in the Defect Log sheet, with one Markdown report per bug in `bug-reports/`.
 
 **Test accounts (public demo data):**
 - Admin: `admin@practicesoftwaretesting.com` / `welcome01`
@@ -70,7 +70,7 @@ This plan describes how I test the **Toolshop** e-commerce application from star
 | Level / Type | How |
 |---|---|
 | Smoke testing | 10-minute pass on the critical path before each cycle. If it fails, the cycle stops. |
-| Functional testing | 126 scripted test cases in `test-cases/Toolshop_E2E_Test_Cases.xlsx` |
+| Functional testing | 131 scripted test cases in `test-cases/Toolshop_E2E_Test_Cases.xlsx` |
 | Negative and boundary testing | Equivalence partitioning, boundary value analysis, decision tables |
 | End-to-end testing | Complete journeys across UI, admin and API (see `02_Test_Scenarios.md`) |
 | Exploratory testing | 8 time-boxed charters (session-based test management) |
@@ -89,7 +89,7 @@ This plan describes how I test the **Toolshop** e-commerce application from star
 | Cycle | Build | Content | Duration (suggested) |
 |---|---|---|---|
 | 0 – Preparation | – | Explore the app, write requirements and test cases, prepare data | 2 days |
-| 1 – Functional | Main | Smoke test, then all 126 test cases | 3 days |
+| 1 – Functional | Main | Smoke test, then all 131 test cases | 3 days |
 | 2 – Defect hunting | With-bugs | Smoke test, Critical and High cases, all 8 exploratory charters | 2 days |
 | 3 – Regression | Main | Critical and High cases, plus cases linked to defects | 1 day |
 | Reporting | – | Test Summary Report, README update | 0.5 day |

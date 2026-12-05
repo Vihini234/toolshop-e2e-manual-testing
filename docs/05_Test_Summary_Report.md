@@ -1,6 +1,6 @@
 # Test Summary Report: Toolshop E2E Manual Testing
 
-> Fill this in after execution. The figures come from the **Summary** and **RTM** sheets of the workbook.
+Figures in this report come from the **Summary** and **RTM** sheets of the workbook.
 
 | Item | Detail |
 |---|---|
@@ -15,7 +15,7 @@ _Two or three sentences: what was tested, the overall quality verdict, and the b
 ## 2. Execution results
 | Metric | Value |
 |---|---|
-| Total test cases | 126 |
+| Total test cases | 131 |
 | Executed | |
 | Passed | |
 | Failed | |

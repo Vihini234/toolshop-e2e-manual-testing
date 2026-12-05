@@ -1,0 +1,16 @@
+Req ID,Requirement,Description,Priority,No. of Test Cases,Linked TC IDs
+REQ-01,User Registration,"A visitor can create a customer account; mandatory fields, formats and password rules are validated.",High,10,TC-REG-001 TC-REG-002 TC-REG-003 TC-REG-004 TC-REG-005 TC-REG-006 TC-REG-007 TC-REG-008 TC-REG-009 TC-REG-010
+REQ-02,Authentication,"Registered users can log in, log out and recover a password; invalid credentials are rejected safely.",High,10,TC-AUTH-001 TC-AUTH-002 TC-AUTH-003 TC-AUTH-004 TC-AUTH-005 TC-AUTH-006 TC-AUTH-007 TC-AUTH-008 TC-AUTH-009 TC-AUTH-010
+REQ-03,Product Catalogue,"Users can browse products, categories, rentals and product detail pages with correct data.",High,9,TC-PRD-001 TC-PRD-002 TC-PRD-003 TC-PRD-004 TC-PRD-005 TC-PRD-006 TC-PRD-007 TC-PRD-008 TC-PRD-009
+REQ-04,Search,Users can search products by keyword and see relevant results or a clear no-results message.,Medium,7,TC-SRCH-001 TC-SRCH-002 TC-SRCH-003 TC-SRCH-004 TC-SRCH-005 TC-SRCH-006 TC-SRCH-007
+REQ-05,Filter & Sort,"Users can filter by category, brand and price range, and sort by name and price.",Medium,11,TC-FLT-001 TC-FLT-002 TC-FLT-003 TC-FLT-004 TC-FLT-005 TC-FLT-006 TC-FLT-007 TC-FLT-008 TC-FLT-009 TC-FLT-010 TC-FLT-011
+REQ-06,Shopping Cart,"Users can add, update and remove items; quantities and totals are calculated correctly.",High,9,TC-CART-001 TC-CART-002 TC-CART-003 TC-CART-004 TC-CART-005 TC-CART-006 TC-CART-007 TC-CART-008 TC-CART-009
+REQ-07,Checkout & Payment,Users can complete the multi-step checkout with each payment method; an invoice is created.,Critical,12,TC-CHK-001 TC-CHK-002 TC-CHK-003 TC-CHK-004 TC-CHK-005 TC-CHK-006 TC-CHK-007 TC-CHK-008 TC-CHK-009 TC-CHK-010 TC-CHK-011 TC-CHK-012
+REQ-08,My Account,"Logged-in users can manage profile, favourites, invoices and messages.",Medium,7,TC-ACC-001 TC-ACC-002 TC-ACC-003 TC-ACC-004 TC-ACC-005 TC-ACC-006 TC-ACC-007
+REQ-09,Contact Form,Visitors and users can send a message; fields and attachments are validated.,Low,5,TC-CON-001 TC-CON-002 TC-CON-003 TC-CON-004 TC-CON-005
+REQ-10,Admin - Catalogue,"Admin can create, edit and delete products, brands and categories.",High,8,TC-ADMC-001 TC-ADMC-002 TC-ADMC-003 TC-ADMC-004 TC-ADMC-005 TC-ADMC-006 TC-ADMC-007 TC-ADMC-008
+REQ-11,Admin - Orders & Users,"Admin can view and update orders, users and customer messages.",High,6,TC-ADMO-001 TC-ADMO-002 TC-ADMO-003 TC-ADMO-004 TC-ADMO-005 TC-ADMO-006
+REQ-12,Localisation,The UI can be switched between supported languages without breaking layout or function.,Low,3,TC-L10N-001 TC-L10N-002 TC-L10N-003
+REQ-13,REST API,"The public API behaves as documented in Swagger: status codes, schema, auth and errors.",High,13,TC-API-001 TC-API-002 TC-API-003 TC-API-004 TC-API-005 TC-API-006 TC-API-007 TC-API-008 TC-API-009 TC-API-010 TC-API-011 TC-API-012 TC-API-013
+REQ-14,Data Integrity,Data shown in the UI matches the API / database; totals and relationships are consistent.,High,5,TC-DATA-001 TC-DATA-002 TC-DATA-003 TC-DATA-004 TC-DATA-005
+REQ-15,Non-Functional,"Usability, accessibility, cross-browser/responsive behaviour and basic security hygiene.",Medium,11,TC-NFR-001 TC-NFR-002 TC-NFR-003 TC-NFR-004 TC-NFR-005 TC-NFR-006 TC-NFR-007 TC-NFR-008 TC-NFR-009 TC-NFR-010 TC-NFR-011
